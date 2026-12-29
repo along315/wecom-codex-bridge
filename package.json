@@ -1,0 +1,16 @@
+{
+  "name": "wecom-codex-bridge",
+  "version": "1.0.1",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Personal WeCom long-connection bridge for an existing local Codex CLI",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "setup": "node src/cli.mjs setup",
+    "start": "node src/cli.mjs start",
+    "doctor": "node src/cli.mjs doctor",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": { "@wecom/aibot-node-sdk": "1.0.7" }
+}

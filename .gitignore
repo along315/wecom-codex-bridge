@@ -1,0 +1,20 @@
+node_modules/
+.superpowers/
+*.log
+.env
+config.local.json
+state.json
+tasks/
+.DS_Store
+
+# Local-only credentials, runtime state and generated files
+.env.*
+!.env.example
+config.json
+*.local.json
+bridge.lock
+*.pem
+*.key
+*.p12
+*.pfx
+coverage/
